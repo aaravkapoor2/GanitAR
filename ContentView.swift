@@ -11,8 +11,9 @@ struct RandomTopic: View {
     @State private var response = ""
     @State private var limit = 7
     @State private var refreshContent = false
-    @State private var isCorrect = false
     @State private var showOverlay = true
+    @State private var isCorrect: Bool = false
+    
     init(){
         //MARK: BROKEN
         for _ in 0...amountOfShapes{
@@ -115,6 +116,7 @@ struct RandomTopic: View {
                     if let conv = Int(response){
                         if conv == (amountOfShapes + 1){
                             Text("Correct!")
+                            
                             Button("Advance"){
                                 limit += 1
                                 //showOverlay = false

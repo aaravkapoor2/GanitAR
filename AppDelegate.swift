@@ -10,7 +10,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
 
         // Create the SwiftUI view that provides the window contents.
-        let contentView = RandomTopicOne() //Switch to RandomTopic() for counting
+        let contentView = RandomTopic() //Switch to RandomTopic() for counting
 
         // Use a UIHostingController as window root view controller.
         let window = UIWindow(windowScene: UIApplication.shared.connectedScenes.first as! UIWindowScene)
